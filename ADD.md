@@ -1,1 +1,19 @@
-Welcome to the BeaverBuck wiki!
+# Objective
+BeaverBuck is an app 
+# Audience
+
+# Experience
+
+# Technical
+### External Services
+### Screens
+### View/View Controllers/Classes
+### Data Models
+
+# MVP Milestones
+### Week 3
+### Week 4
+### Week 5
+### Week 6
+### Week 7
+### Week 8
